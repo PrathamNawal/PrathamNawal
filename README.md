@@ -18,7 +18,8 @@ I think the fastest way to write a good spec is to have already built a rough ve
 
 | Project | What it does | The number that matters |
 |---|---|---|
-| [review-trust-agent](https://github.com/PrathamNawal/review-trust-agent) | Investigates whether a review is fake, with a live dashboard | Jev Choice reached 9.2% recall and 84.2% accuracy in an interim 961-review evaluation—establishing a baseline for further improvement |
+| [review-trust-agent](https://github.com/PrathamNawal/review-trust-agent) | Gathers evidence on a Yelp review for a human analyst | A newer trained model ranks filtered reviews better (AUROC 0.753 → 0.788) but finds only 8.4% of them at 87.8% accuracy, short of my 20% goal ([in review](https://github.com/PrathamNawal/review-trust-agent/pull/11), not yet live) |
+| [harness2-lab](https://github.com/PrathamNawal/harness2-lab) | A support agent that rewrites its own instructions | Its self-improvement raised practice cases passed 64% → 77%, but unseen cases fell 75% → 64%, so I did not adopt the change ([write-up in review](https://github.com/PrathamNawal/harness2-lab/pull/4)) |
 | [agentic-commerce-dispute-resolver](https://github.com/PrathamNawal/agentic-commerce-dispute-resolver) | 4-agent pipeline adjudicating AI-purchasing-agent disputes | Ships an explicit "what's real vs. stubbed" architecture doc |
 | [olx-negotiation-copilot](https://github.com/PrathamNawal/olx-negotiation-copilot) | Multi-round negotiation agent that holds a walk-away price | Full brief → design → eval trail, not just a demo |
 | [AIPMs](https://github.com/PrathamNawal/AIPMs) | 6-lab interactive course on how AI products actually work | Built for PMs who want the technical floor, not just the vibes |
